@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "apipost-api-token",
+      "description": "ApiPost API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "apiPost": {
+      "type": "http",
+      "url": "https://open.apipost.net/mcp",
+      "headers": {
+        "api-token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo0Njk4NjM4ODYyODAzNTk5MzYsImlzcyI6ImFwaXBvc3QiLCJleHAiOjE3ODc4ODE5ODl9.WQXwUX8jo_RT5j2KyvODsXkzTy-PCtaglkctFqKiWvU"
+      }
+    }
+  }
+}
